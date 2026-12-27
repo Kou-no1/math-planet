@@ -1,5 +1,7 @@
 # くくっち
 
+> 開発は [manabitane/keisan-no-hoshi](https://github.com/manabitane/keisan-no-hoshi) で行います。ここは旧URLの公開専用です。
+
 掛け算を遊びながら練習する、子ども向けのWebアプリです。初期版はバックエンドを使わず、進捗・コイン・経験値・称号・問題別成績を端末の `localStorage` に保存します。
 
 ## 主な機能
