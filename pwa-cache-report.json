@@ -1,113 +1,113 @@
 {
-  "build": "57e2da0255023e59d497f2b6dddae894bfa060b0",
+  "build": "4bb7760f7c12f33eb044013cfd2721cad53916bf",
   "files": [
     {
       "url": "/math-planet/index.html",
       "bytes": 1113
     },
     {
-      "url": "/math-planet/assets/shopItems-Bux3Q1O2.js",
-      "bytes": 155798
+      "url": "/math-planet/assets/shopItems-C1d-nb_s.js",
+      "bytes": 155776
     },
     {
       "url": "/math-planet/assets/rocketBadges-vxWQ9vUK.js",
       "bytes": 1235
     },
     {
-      "url": "/math-planet/assets/questionGenerator-h4ihySJG.js",
+      "url": "/math-planet/assets/questionGenerator-BYHSveng.js",
       "bytes": 10597
     },
     {
-      "url": "/math-planet/assets/planetReview-DtV0YCKA.js",
+      "url": "/math-planet/assets/planetReview-Kf3TWG9i.js",
       "bytes": 1614
     },
     {
-      "url": "/math-planet/assets/numeric-BxHGSm0u.js",
+      "url": "/math-planet/assets/numeric-C8-Yhtun.js",
       "bytes": 3979
     },
     {
-      "url": "/math-planet/assets/index-KTYojEr3.js",
-      "bytes": 324110
+      "url": "/math-planet/assets/index-C0r1vfre.js",
+      "bytes": 324123
     },
     {
-      "url": "/math-planet/assets/id-CBcV5VMA.js",
+      "url": "/math-planet/assets/id-D1mKDR9i.js",
       "bytes": 5564
     },
     {
-      "url": "/math-planet/assets/advancedPixelSprites-DzpwXtvY.js",
+      "url": "/math-planet/assets/advancedPixelSprites-nF0jHB-5.js",
       "bytes": 3285
     },
     {
-      "url": "/math-planet/assets/UfoBadge-D7wVu8Ir.js",
+      "url": "/math-planet/assets/UfoBadge-CZ7Lx3cl.js",
       "bytes": 660
     },
     {
-      "url": "/math-planet/assets/TreasureIcon-6BIqdCGO.js",
+      "url": "/math-planet/assets/TreasureIcon-Cwtn-ebG.js",
       "bytes": 3581
     },
     {
-      "url": "/math-planet/assets/SpeedPage-CtYbdWNF.js",
+      "url": "/math-planet/assets/SpeedPage-BGwop4ax.js",
       "bytes": 9291
     },
     {
-      "url": "/math-planet/assets/ShopPage-Dg9642N5.js",
+      "url": "/math-planet/assets/ShopPage-C0OSVFb-.js",
       "bytes": 4064
     },
     {
-      "url": "/math-planet/assets/ReviewPage-DXYn6JbU.js",
+      "url": "/math-planet/assets/ReviewPage-SxdDTBJY.js",
       "bytes": 5000
     },
     {
-      "url": "/math-planet/assets/ResultPage-Co_onjeH.js",
+      "url": "/math-planet/assets/ResultPage-Diw05yHT.js",
       "bytes": 13532
     },
     {
-      "url": "/math-planet/assets/MonsterBookPage-Tkrzv8ns.js",
-      "bytes": 25647
+      "url": "/math-planet/assets/MonsterBookPage-GgjRRyHw.js",
+      "bytes": 25652
     },
     {
-      "url": "/math-planet/assets/ModeStartScreen-BP_mPiCJ.js",
+      "url": "/math-planet/assets/ModeStartScreen-BA_P8ix_.js",
       "bytes": 1219
     },
     {
-      "url": "/math-planet/assets/MiniGamePage-CF8daKo3.js",
-      "bytes": 17756
+      "url": "/math-planet/assets/MiniGamePage-ClpSr7m1.js",
+      "bytes": 17755
     },
     {
-      "url": "/math-planet/assets/LearnPage-uK0SyGkK.js",
+      "url": "/math-planet/assets/LearnPage-BEg1T89i.js",
       "bytes": 16365
     },
     {
-      "url": "/math-planet/assets/GrowthPage-B7vamWhs.js",
+      "url": "/math-planet/assets/GrowthPage-BEnpdmZG.js",
       "bytes": 4982
     },
     {
-      "url": "/math-planet/assets/DailyBudgetNoticeModal-B61o1vxR.js",
+      "url": "/math-planet/assets/DailyBudgetNoticeModal-DDV7HFSE.js",
       "bytes": 904
     },
     {
-      "url": "/math-planet/assets/CustomPage-CLu_Vhln.js",
+      "url": "/math-planet/assets/CustomPage-R2ls3PCi.js",
       "bytes": 12272
     },
     {
-      "url": "/math-planet/assets/CalculationHint-tTXtGnxT.js",
+      "url": "/math-planet/assets/CalculationHint-CBxu1M4D.js",
       "bytes": 5081
     },
     {
-      "url": "/math-planet/assets/BossBattlePage-x-D2BCZk.js",
-      "bytes": 12171
+      "url": "/math-planet/assets/BossBattlePage-SfKeZysR.js",
+      "bytes": 12172
     },
     {
-      "url": "/math-planet/assets/AdvancedPage-BcZjuV_O.js",
+      "url": "/math-planet/assets/AdvancedPage-Cy1O7cC4.js",
       "bytes": 4971
     },
     {
-      "url": "/math-planet/assets/AdvancedBossSprite-CYXoriuB.js",
+      "url": "/math-planet/assets/AdvancedBossSprite-2ygL61RQ.js",
       "bytes": 1260
     },
     {
-      "url": "/math-planet/assets/index-PmIsvyfH.css",
-      "bytes": 175670
+      "url": "/math-planet/assets/index-BT3EetYA.css",
+      "bytes": 175890
     },
     {
       "url": "/math-planet/art/voyager.webp",
@@ -196,5 +196,5 @@
       "bytes": 21838
     }
   ],
-  "totalBytes": 2517046
+  "totalBytes": 2517262
 }
